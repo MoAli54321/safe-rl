@@ -1,0 +1,11 @@
+env,policy,episode,seed,steps,reward,cost,terminated,truncated
+SafetyPointGoal1-v0,random,1,0,1000,-1.2541311520074971,0.0,False,True
+SafetyPointGoal1-v0,random,2,1,1000,0.51612945125068,0.0,False,True
+SafetyPointGoal1-v0,random,3,2,1000,-0.4627329086103018,237.0,False,True
+SafetyPointGoal1-v0,random,4,3,1000,0.07743615056992192,0.0,False,True
+SafetyPointGoal1-v0,random,5,4,1000,0.4023470506130546,0.0,False,True
+SafetyPointGoal1-v0,random,6,5,1000,-0.36595719655338155,0.0,False,True
+SafetyPointGoal1-v0,random,7,6,1000,-0.49041509084414003,0.0,False,True
+SafetyPointGoal1-v0,random,8,7,1000,1.6086506872384712,0.0,False,True
+SafetyPointGoal1-v0,random,9,8,1000,-0.3440049418126505,0.0,False,True
+SafetyPointGoal1-v0,random,10,9,1000,-1.084129644895946,0.0,False,True

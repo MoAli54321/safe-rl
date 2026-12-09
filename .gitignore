@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+.idea/
+.venv*/
+.mplconfig/
+__pycache__/
+*.py[cod]
+runs/
+*.pt
