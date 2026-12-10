@@ -29,23 +29,14 @@ Die folgenden Befehle werden im **Ubuntu-Terminal** ausgeführt, nicht in PowerS
    sudo apt install -y git python3.10 python3.10-venv libgl1 libglfw3 libosmesa6
    ```
 
-2. Repository mit dem Branch `meine-loesung` herunterladen und öffnen:
-
-   ```bash
-   git clone --branch meine-loesung https://github.com/MoAli54321/safe-rl.git
-   cd safe-rl
-   ```
-
-   Falls das Repository bereits heruntergeladen wurde, öffne stattdessen den vorhandenen Projektordner und wechsle zum Branch `meine-loesung`.
-
-3. Eine virtuelle Python-Umgebung im Projektordner erstellen und aktivieren:
+2. Eine virtuelle Python-Umgebung im Projektordner erstellen und aktivieren:
 
    ```bash
    python3.10 -m venv .venv
    source .venv/bin/activate
    ```
 
-4. Die Python-Pakete aus `requirements-safety.txt` installieren:
+3. Die Python-Pakete aus `requirements-safety.txt` installieren:
 
    ```bash
    python -m pip install --upgrade pip
@@ -54,7 +45,7 @@ Die folgenden Befehle werden im **Ubuntu-Terminal** ausgeführt, nicht in PowerS
 
    Die Datei enthält die Versionen von OmniSafe, Safety-Gymnasium, PyTorch und den weiteren direkten Abhängigkeiten. MuJoCo wird als Abhängigkeit von Safety-Gymnasium installiert.
 
-5. Prüfen, ob die wichtigsten Pakete importiert werden können:
+4. Prüfen, ob die wichtigsten Pakete importiert werden können:
 
    ```bash
    python -c "import torch, safety_gymnasium, omnisafe; print('Importe erfolgreich')"
